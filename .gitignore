@@ -1,0 +1,22 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Credentials
+credentials.json
+service-account-key.json
+*.pem
+*.key
+
+# Local logs
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
