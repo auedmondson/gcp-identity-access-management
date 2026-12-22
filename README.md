@@ -72,6 +72,28 @@ This project demonstrates how Google Cloud IAM and Secret Manager can address th
 - Regional secret replication
 - Administrative auditability
 
+
+## Implementation Evidence
+
+### API Enablement
+![API Enablement](screenshots/05-api-enablement-validation.png)
+
+### Organization Policy Compliance
+![Policy Resolution](screenshots/07d-secret-replication-resolution.png)
+
+### Least-Privilege IAM Configuration
+![IAM Binding](screenshots/08-least-privilege-iam-binding.png)
+
+### Service Account Access Validation
+![Authorized Access](screenshots/09-authorized-secret-access.png)
+
+### Security Auditing
+![Audit Logs](screenshots/14-secret-manager-audit-logs.png)
+
+Additional implementation evidence is available in the
+[screenshots directory](screenshots/).
+
+
 ## Troubleshooting
 
 During implementation, automatic secret replication was rejected by an enforced organization policy.
