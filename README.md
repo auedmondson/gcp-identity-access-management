@@ -114,6 +114,56 @@ Additional troubleshooting documentation is available in the docs directory.
 | Cloud Shell | AWS CloudShell |
 | Resource Labels | Resource Tags |
 
+
+## Deployment Instructions
+
+### Prerequisites
+
+- Google Cloud CLI installed
+- Authenticated Google Cloud account
+- Active Google Cloud project
+- Appropriate IAM permissions
+- Service account impersonation authorization
+
+### Clone the Repository
+
+    git clone https://github.com/auedmondson/gcp-identity-access-management.git
+    cd gcp-identity-access-management
+
+### Configure the Environment
+
+    source scripts/01-environment-setup.sh YOUR_PROJECT_ID
+
+### Deploy and Validate
+
+    bash scripts/02-api-management.sh
+    bash scripts/03-service-account-setup.sh
+    bash scripts/04-secret-management.sh
+    bash scripts/05-access-validation.sh
+    bash scripts/06-governance.sh
+    bash scripts/07-audit-logging.sh
+
+The authenticated principal must have permission to
+impersonate the dedicated service account before
+executing the access validation script.
+
+The configured region must also comply with the
+effective organization resource location policy.
+
+### Resource Cleanup
+
+    bash scripts/08-cleanup.sh
+
+Review the displayed resource information before
+confirming deletion.
+
+### Testing Status
+
+The core architecture was validated through manual
+implementation. The reusable scripts are provided
+as reference automation and have not been tested
+as a complete deployment sequence.
+
 ## Repository Structure
 
 - architecture/ - Solution architecture diagram
